@@ -1,6 +1,6 @@
 {
-  "name": "Jasmine Advisory",
-  "description": "Professional global commodity trading and export facilitation services by Jasmine Advisory Sdn. Bhd.",
+  "name": "Jasmine Advisory Sdn. Bhd.",
+  "description": "Jasmine Advisory Sdn. Bhd. is a leading Malaysian global commodity trading and export facilitation partner specializing in Petroleum, Fertilizers, Agricultural Goods, Metals, and Edible Oils.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
