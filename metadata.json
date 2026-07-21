@@ -1,0 +1,6 @@
+{
+  "name": "Jasmine Advisory",
+  "description": "Professional global commodity trading and export facilitation services by Jasmine Advisory Sdn. Bhd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
