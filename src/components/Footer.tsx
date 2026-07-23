@@ -74,19 +74,23 @@ export default function Footer({ onNavClick }: FooterProps) {
             <div className="space-y-3 text-xs leading-relaxed">
               <p>
                 <strong className="text-white">HQ Office:</strong><br />
-                Level 19, Two Central, No. 8, Jalan Ampang,<br />
-                50450 Kuala Lumpur, Malaysia
+                Block G-2-5, Boulevard Business Park,<br />
+                Off Jalan Kuching, 51200 Kuala Lumpur,<br />
+                Selangor, MALAYSIA
               </p>
               <p>
-                <strong className="text-white">Email:</strong>{' '}
-                <a href="mailto:trade@jasmineadvisory.com" className="hover:text-blue-400 transition-colors">
-                  trade@jasmineadvisory.com
+                <strong className="text-white">Email:</strong><br />
+                <a href="mailto:info@jasmineadvisory.com" className="hover:text-blue-400 transition-colors block">
+                  info@jasmineadvisory.com
+                </a>
+                <a href="mailto:jasmineadvisory@outlook.com" className="hover:text-blue-400 transition-colors block mt-0.5">
+                  jasmineadvisory@outlook.com
                 </a>
               </p>
               <p>
-                <strong className="text-white">Telephone:</strong>{' '}
-                <a href="tel:+60321818888" className="hover:text-blue-400 transition-colors">
-                  +60 3-2181 8888
+                <strong className="text-white">Telephone:</strong><br />
+                <a href="tel:+60129819919" className="hover:text-blue-400 transition-colors">
+                  +6012-981 9919
                 </a>
               </p>
             </div>

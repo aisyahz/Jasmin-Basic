@@ -85,10 +85,10 @@ export default function Contact() {
                     Telephone
                   </h4>
                   <a
-                    href="tel:+60321818888"
+                    href="tel:+60129819919"
                     className="text-sm font-semibold text-slate-600 hover:text-[#2563EB] transition-colors"
                   >
-                    +60 3-2181 8888
+                    +6012-981 9919
                   </a>
                   <p className="text-xs text-slate-400 mt-0.5">Mon - Fri, 9:00 AM - 6:00 PM (GMT+8)</p>
                 </div>
@@ -103,13 +103,21 @@ export default function Contact() {
                   <h4 className="text-sm font-bold text-[#0F172A] uppercase tracking-wider mb-1">
                     Email Inquiries
                   </h4>
-                  <a
-                    href="mailto:trade@jasmineadvisory.com"
-                    className="text-sm font-semibold text-slate-600 hover:text-[#2563EB] transition-colors"
-                  >
-                    trade@jasmineadvisory.com
-                  </a>
-                  <p className="text-xs text-slate-400 mt-0.5">Response within 24 business hours</p>
+                  <div className="flex flex-col space-y-1">
+                    <a
+                      href="mailto:info@jasmineadvisory.com"
+                      className="text-sm font-semibold text-slate-600 hover:text-[#2563EB] transition-colors"
+                    >
+                      info@jasmineadvisory.com
+                    </a>
+                    <a
+                      href="mailto:jasmineadvisory@outlook.com"
+                      className="text-sm font-semibold text-slate-600 hover:text-[#2563EB] transition-colors"
+                    >
+                      jasmineadvisory@outlook.com
+                    </a>
+                  </div>
+                  <p className="text-xs text-slate-400 mt-1.5">Response within 24 business hours</p>
                 </div>
               </div>
 
@@ -123,8 +131,9 @@ export default function Contact() {
                     Registered Office
                   </h4>
                   <p className="text-sm text-slate-600 leading-relaxed font-semibold">
-                    Level 19, Two Central, No. 8, Jalan Ampang,<br />
-                    50450 Kuala Lumpur, Malaysia
+                    Block G-2-5, Boulevard Business Park,<br />
+                    Off Jalan Kuching, 51200 Kuala Lumpur,<br />
+                    Selangor, MALAYSIA
                   </p>
                 </div>
               </div>
