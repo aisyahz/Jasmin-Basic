@@ -37,7 +37,7 @@ export default function Footer({ onNavClick }: FooterProps) {
               Provides premier global commodity sourcing, trade facilitation, custom clearing guidance, and structured logistics mapping across South East Asia and international markets.
             </p>
             <p className="text-[11px] text-slate-500 font-mono">
-              Registration No: 202401039482 (1548293-T)
+              Registration No: 202501001722 (1603136-M)
             </p>
           </div>
 

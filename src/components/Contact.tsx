@@ -67,7 +67,7 @@ export default function Contact() {
                     Jasmine Advisory Sdn. Bhd.
                   </h4>
                   <p className="text-xs font-semibold text-slate-500">
-                    Registration No: 202401039482 (1548293-T)
+                    Registration No: 202501001722 (1603136-M)
                   </p>
                   <p className="text-xs text-slate-400 mt-0.5">
                     Global Commodity Sourcing &amp; Export Facilitation
